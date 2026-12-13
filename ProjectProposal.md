@@ -10,11 +10,13 @@ Machine vision using AI object recognition selects a patter for the hand to gras
 
 ## Methods 
 1. Software:
-    + Mathlab robotic hand toolbox(tentative)
+    + Mathlab
+    + SynGrasp ToolBox [^6]
+    + Isaac Lab (or some other physical simulator)
+    + URDF (Gives physical properties)
     + python (tentative)
     + GitHub
-    + VLM-YOLOE [^6] (tentative)
-2. Hardware:
+2. Hardware(future step):
     + Robotic hand
     + Raspberry Pi HQ camera
 3. Methodology (tentative) 
@@ -27,7 +29,7 @@ Machine vision using AI object recognition selects a patter for the hand to gras
     + Inverse kinematics solver for a robotic hand [^5] (seems antique)
 4. Books:
     + Intro to robotics, 3rd edition. Craig.
-    + Robotic toolbox for python, peter corke 
+    + Robotic toolbox for python, peter corke
 ## Expected results (*INCOMPLETE, needs to be related to the scope*)
 An eye-hand coordinated system that allows a robotic hand to firmly grasp different shapes of objects, without damaging it.  
 ## Further research
@@ -42,5 +44,6 @@ https://www.researchgate.net/publication/394014243_Deep_Learning_for_Computer_Vi
 [^3]: Li, Y., Guo, C., Ren, J., Chen, B., Cheng, C., Zhang, H., & Lu, H. (2025). SoftGrasp: Adaptive grasping for dexterous hand based on multimodal imitation learning. Biomimetic Intelligence and Robotics, 5(2), 100217. https://doi.org/10.1016/j.birob.2025.100217
 [^4]: Gerratt, A. P., Sommer, N., Lacour, S. P., & Billard, A. (2014). Stretchable capacitive tactile skin on humanoid robot fingers — First experiments and results. 2014 IEEE-RAS International Conference on Humanoid Robots, 238–245. https://doi.org/10.1109/humanoids.2014.7041366
 [^5]: Claret, J.-A., & Suárez, R. (2011). Efficient and practical determination of grasping configurations for anthropomorphic hands. IFAC Proceedings Volumes, 44(1), 14660–14666. https://doi.org/10.3182/20110828-6-it-1002.00711
-[^6]: Ao, W., Liu, L., Chen, H., Lin, Z., Han, J., & Ding, G. (2025). YOLOE: Real-time seeing anything (2503.07465v1). arXiv. https://arxiv.org/abs/2503.07465v1
+[^6]: https://sites.google.com/unisi.it/syngrasp/home-page
+
 
