@@ -16,7 +16,7 @@ Machine vision using AI object recognition selects a patter for the hand to gras
 1. Software:
     + Mathlab (fmincon)
     + SynGrasp ToolBox [^6]
-    + Isaac Lab (or some other physical simulator)(MuJoCo)
+    + Isaac Lab (or some other physical simulator)(MuJoCo)(Gazebo)
     + SolidWorks
     + URDF (Gives physical properties)
     + python (Pythorch)
