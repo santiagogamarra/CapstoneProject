@@ -23,7 +23,7 @@ Machine vision using AI object recognition selects a patter for the hand to gras
     + GitHub
     + ROS
 2. Hardware(future step):
-    + Robotic hand
+    + Robotic hand: 16 DOF, tendon-based (inspired on ORCA Dexterity [^7])
     + Raspberry Pi HQ camera
 3. Methodology (tentative) 
     + Large language model 
@@ -51,5 +51,6 @@ https://www.researchgate.net/publication/394014243_Deep_Learning_for_Computer_Vi
 [^4]: Gerratt, A. P., Sommer, N., Lacour, S. P., & Billard, A. (2014). Stretchable capacitive tactile skin on humanoid robot fingers — First experiments and results. 2014 IEEE-RAS International Conference on Humanoid Robots, 238–245. https://doi.org/10.1109/humanoids.2014.7041366
 [^5]: Claret, J.-A., & Suárez, R. (2011). Efficient and practical determination of grasping configurations for anthropomorphic hands. IFAC Proceedings Volumes, 44(1), 14660–14666. https://doi.org/10.3182/20110828-6-it-1002.00711
 [^6]: https://sites.google.com/unisi.it/syngrasp/home-page
+[^7]: https://www.orcahand.com/ 
 
 
