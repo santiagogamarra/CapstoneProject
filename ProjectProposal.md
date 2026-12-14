@@ -6,7 +6,7 @@ This project provides an opportunity to explore how visual perception can be int
 
 Overall, this project is valuable because it combines computer vision, robotics, and intelligent control in a practical engineering application. The knowledge gained through its development could contribute to more reliable and adaptable robotic systems while providing hands-on experience in sensor selection, image processing, system integration, and performance evaluation.
 
-In order to achieve an proper grasping, a hand must be trained, the same applies to a dexterous robotic hand. In order to train and perdorm simulations with the 
+In order to achieve an proper grasping, a hand must be trained, the same applies to a dexterous robotic hand. In order to train and perform simulations with the 
 robotic hand, a proper model of a Dexterous Robotic hand with 16 Degrees Of Freedom (DOF) on Matlab will be generated, using DH parameters for each joint, the kinematics of the hand can be computed. To provide mechanical constrains and properties, such as Range Of Motion (ROM) of joints, weight and inertia of the parts, a model of the hand will be created in SolidWorks. The physical simulation will be performed on either Isaac Lab or Simscape Multibody toolbox of Matlab, depending on the requirements of the processes. An optimization process will also be used to ensure a good performance.  
 
 ## Scope (*INCOMPLETE, make a specific, very precise explanation of the project*)
