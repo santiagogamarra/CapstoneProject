@@ -1,5 +1,5 @@
 # Kinematics 
-
+[^1] 
 ## Steps Made
 1) Initial Optimization Setup: Configured fmincon with the Sequential Quadratic Programming (SQP) algorithm to optimize all 16 joint angles so that the five fingertips wrap around a target sphere while maintaining opposition between the thumb and the other four fingers. Kept the hand’s natural joint limits intact, moved pad alignment and lower-hemisphere preference into the objective function as soft penalties, and introduced a multi-start loop with diverse initial postures to avoid local minima.
   
@@ -22,3 +22,6 @@ Solutions Applied
 + Recognizing the Little Finger’s Physical Bound: Identified the 8 mm gap as a real kinematic limit for smaller spheres centered at zero, which can be resolved either by shifting the sphere laterally, using a larger radius, or treating smaller spheres as four-finger grasps.
 + Soft Objectives & Multi-Start Search: Replaced rigid thumb constraints with weighted objective terms encouraging pad-facing contact and lower-hemisphere placement, paired with multiple initial guesses so the solver selects the lowest-cost grasp automatically.
 + Full-Body Collision & Angle Verification: Expanded collision checks from fingertips alone to multiple sampled points along every link with a thickness buffer, restored full visibility of iteration progress when needed, and pinpointed the remaining thumb penetration to double-counting the joint angle inside the manual DH loop after SynGrasp had already updated it.
+
+
+[^1]: Chen Chen, F., Favetto, A., Mousavi, M., Ambrosio, E., Appendino, S., Manfredi, D., Pescarmona, F., Calafiore, G., & Bona, B. (2011). Human Hand: Kinematics, Statics, and Dynamics. 41st International Conference on Environmental Systems. https://doi.org/10.2514/6.2011-5249
