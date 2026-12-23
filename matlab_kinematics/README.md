@@ -25,4 +25,4 @@ Solutions Applied
 
 
 [^1]: Chen Chen, F., Favetto, A., Mousavi, M., Ambrosio, E., Appendino, S., Manfredi, D., Pescarmona, F., Calafiore, G., & Bona, B. (2011). Human Hand: Kinematics, Statics, and Dynamics. 41st International Conference on Environmental Systems. https://doi.org/10.2514/6.2011-5249
-[^1]: Buchholz, B., & Armstrong, T. J. (1992). A kinematic model of the human hand to evaluate its prehensile capabilities. Journal of Biomechanics, 25(2), 149–162. https://doi.org/10.1016/0021-9290(92)90272-3
+[^2]: Buchholz, B., & Armstrong, T. J. (1992). A kinematic model of the human hand to evaluate its prehensile capabilities. Journal of Biomechanics, 25(2), 149–162. https://doi.org/10.1016/0021-9290(92)90272-3
