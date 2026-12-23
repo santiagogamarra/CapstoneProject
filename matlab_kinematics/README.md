@@ -1,5 +1,5 @@
 # Kinematics 
-[^1] 
+Guides for the physical parameters of the length and joint limits. [^1] [^2] 
 ## Steps Made
 1) Initial Optimization Setup: Configured fmincon with the Sequential Quadratic Programming (SQP) algorithm to optimize all 16 joint angles so that the five fingertips wrap around a target sphere while maintaining opposition between the thumb and the other four fingers. Kept the hand’s natural joint limits intact, moved pad alignment and lower-hemisphere preference into the objective function as soft penalties, and introduced a multi-start loop with diverse initial postures to avoid local minima.
   
@@ -25,3 +25,4 @@ Solutions Applied
 
 
 [^1]: Chen Chen, F., Favetto, A., Mousavi, M., Ambrosio, E., Appendino, S., Manfredi, D., Pescarmona, F., Calafiore, G., & Bona, B. (2011). Human Hand: Kinematics, Statics, and Dynamics. 41st International Conference on Environmental Systems. https://doi.org/10.2514/6.2011-5249
+[^1]: Buchholz, B., & Armstrong, T. J. (1992). A kinematic model of the human hand to evaluate its prehensile capabilities. Journal of Biomechanics, 25(2), 149–162. https://doi.org/10.1016/0021-9290(92)90272-3
