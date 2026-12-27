@@ -23,7 +23,7 @@ Solutions Applied
 + Full-Body Collision & Angle Verification: Expanded collision checks from fingertips alone to multiple sampled points along every link with a thickness buffer, restored full visibility of iteration progress when needed, and pinpointed the remaining thumb penetration to double-counting the joint angle inside the manual DH loop after SynGrasp had already updated it.
 
 
-Improvements required
+## Improvements required
 + Soft Objectives & Multi-Start Search: Replace rigid thumb constraints with weighted objective terms encouraging pad-facing contact and lower-hemisphere placement, paired with multiple initial guesses so the solver selects the lowest-cost grasp automatically.
 + Improvements in Cost Function of the Optimization: Provide a better balance of the parameters in the cost function to achieve a more natural grasp.
 + Apply Physics Simulation to the Cost Function: Make a realistic model requires the physics for the object to being properly grabbed. 
